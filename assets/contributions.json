@@ -1823,17 +1823,22 @@
     },
     {
       "date": "2026-11-29",
+      "level": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 133,
+    "total": 134,
     "current_streak": 0,
-    "longest_streak": 126,
+    "longest_streak": 127,
     "busiest_weekday": "Mon",
     "by_weekday": {
-      "Sun": 19,
+      "Sun": 20,
       "Mon": 21,
       "Tue": 18,
       "Wed": 18,
