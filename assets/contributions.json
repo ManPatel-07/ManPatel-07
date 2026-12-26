@@ -1848,12 +1848,17 @@
     },
     {
       "date": "2026-12-25",
+      "level": 2,
+      "count": 1
+    },
+    {
+      "date": "2026-12-26",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 158,
+    "total": 159,
     "current_streak": 0,
     "longest_streak": 129,
     "busiest_weekday": "Mon",
@@ -1863,7 +1868,7 @@
       "Tue": 21,
       "Wed": 22,
       "Thu": 22,
-      "Fri": 21,
+      "Fri": 22,
       "Sat": 24
     }
   }
